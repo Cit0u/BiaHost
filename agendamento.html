@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f1eb">
+  <meta name="description" content="Bianca Beauty — unhas, maquiagem e beleza.">
+  <title>Agendamento | Bianca Alves Beauty</title>
+  <script>
+    (() => {
+      let t; try { t = localStorage.getItem('tema'); } catch {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css?v=1796997137">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✿</span><span>Bianca <i>Alves</i> Beauty<small>NAIL DESIGN STUDIO</small></span></a>
+  <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a class="" href="index.html">Início</a>
+    <a class="" href="servicos.html">Serviços</a>
+    <a class="" href="portfolio.html">Portfólio</a>
+    <a class="" href="contacto.html">Contacto</a>
+    <a class="nav-cta" href="agendamento.html">Agendar <span>↗</span></a>
+  </nav>
+  <button class="theme-toggle" type="button"></button>
+</header>
+<main>
+<section class="page-hero booking-head">
+  <span class="eyebrow">O SEU MOMENTO COMEÇA AQUI</span>
+  <h1>Vamos marcar<br><em>um horário?</em></h1>
+  <p>Escolha o serviço, encontre o melhor dia e selecione um horário disponível.</p>
+</section>
+<section class="booking-wrap section-wrap">
+  <form id="booking-form" class="booking-form">
+    <div class="form-intro">
+      <span class="eyebrow">RESERVA ONLINE</span>
+      <h2>Agende seu momento</h2>
+      <p>Preencha seus dados e escolha a data no calendário. No final, seu pedido é enviado pelo WhatsApp.</p>
+    </div>
+
+    <div class="form-grid">
+      <label>Nome completo *<input name="name" autocomplete="name" required placeholder="Como podemos chamar você?"></label>
+      <label>Telefone / WhatsApp *<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required minlength="10" maxlength="16" placeholder="(31) 90000-0000"></label>
+      <label class="service-picker full">Serviço desejado *
+        <select name="service" required>
+          <option value="" disabled selected>Selecione um serviço</option>
+          <optgroup label="Unhas">
+            <option value="Alongamento em gel (molde F1)">Alongamento em gel (molde F1) — R$ 160</option>
+            <option value="Manutenção de alongamento em gel">Manutenção de alongamento em gel — R$ 110</option>
+            <option value="Banho de gel">Banho de gel — R$ 120</option>
+            <option value="Manutenção de banho de gel">Manutenção de banho de gel — R$ 90</option>
+          </optgroup>
+          <optgroup label="Maquiagem e produção">
+            <option value="Maquiagem social">Maquiagem social — R$ 200</option>
+            <option value="Maquiagem e penteado social">Maquiagem e penteado social — R$ 380</option>
+            <option value="Maquiagem e escova modelada">Maquiagem e escova modelada — R$ 280</option>
+            <option value="Maquiagem e definição de cachos">Maquiagem e definição de cachos — R$ 330</option>
+            <option value="Noivas">Noivas — pacotes a partir de R$ 1.500</option>
+            <option value="Noiva civil (make e penteado)">Noiva civil (make e penteado) — R$ 400</option>
+            <option value="Daminhas">Daminhas — a partir de R$ 180</option>
+            <option value="Debutante">Debutante — a partir de R$ 400</option>
+          </optgroup>
+        </select>
+      </label>
+
+      <div class="date-picker-field full">
+        <div class="field-heading">
+          <label>Escolha a data *</label>
+          <span class="field-hint">Atendimentos de segunda a sábado</span>
+        </div>
+        <input type="hidden" name="date" id="booking-date" required>
+        <div class="calendar" aria-label="Calendário para escolher a data">
+          <div class="calendar-header">
+            <button type="button" class="calendar-nav" id="calendar-prev" aria-label="Mês anterior">‹</button>
+            <strong id="calendar-month" aria-live="polite"></strong>
+            <button type="button" class="calendar-nav" id="calendar-next" aria-label="Próximo mês">›</button>
+          </div>
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+          </div>
+          <div class="calendar-days" id="calendar-days"></div>
+          <div class="calendar-legend"><span><i></i> Disponível</span><span><i></i> Data selecionada</span><span><i></i> Indisponível</span></div>
+        </div>
+        <p class="selected-date" id="selected-date" aria-live="polite">Selecione um dia no calendário para consultar os horários.</p>
+      </div>
+
+      <div class="time-picker-field full">
+        <div class="field-heading">
+          <label>Horário disponível *</label>
+          <span class="field-hint" id="time-hint">Escolha primeiro uma data</span>
+        </div>
+        <input type="hidden" name="time" id="booking-time" required>
+        <div class="time-slots" id="time-slots">
+          <p class="slots-placeholder">Os horários disponíveis aparecerão aqui após selecionar uma data.</p>
+        </div>
+      </div>
+
+      <label class="full">Observação adicional
+        <textarea name="notes" rows="4" maxlength="1000" placeholder="Tem alguma inspiração, preferência ou informação importante?"></textarea>
+      </label>
+    </div>
+
+    <div class="booking-foot">
+      <p>Envie a mensagem no WhatsApp para concluir. O horário só fica reservado após a confirmação da profissional.</p>
+      <div class="booking-actions">
+        <button class="btn btn-whats" type="submit" id="booking-submit" data-base="https://wa.me/5531984980880">Agendar pelo WhatsApp <span>↗</span></button>
+      </div>
+    </div>
+    <div id="booking-message" class="form-message" role="status" aria-live="polite"></div>
+  </form>
+
+  <aside class="booking-aside">
+    <div class="aside-flower">✿</div><span class="eyebrow">INFORMAÇÕES</span>
+    <h3>Um tempinho<br><em>para você.</em></h3>
+    <p>Escolha seu serviço e consulte o calendário para encontrar o melhor momento. A disponibilidade é confirmada pelo WhatsApp.</p>
+    <div class="aside-line"></div>
+    <p><strong>Horário de atendimento</strong><br>Segunda a sábado<br>09:00 — 18:00</p>
+    <small>Domingo: fechado · Último horário disponível: 17h</small>
+  </aside>
+</section>
+</main>
+<footer class="footer">
+  <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✿</span><span>Bianca <i>Alves</i> Beauty<small>NAIL DESIGN STUDIO</small></span></a><p>Realçando sua beleza em cada detalhe.</p></div>
+  <div class="footer-links"><a href="servicos.html">Serviços</a><a href="portfolio.html">Portfólio</a><a href="agendamento.html">Agendamento</a><a href="contacto.html">Contacto</a></div>
+  <small class="copyright">© 2026 Bianca Beauty · Feito com carinho</small>
+</footer>
+<script src="static/js/main.js?v=1796997137"></script>
+
+<script src="static/js/booking.js?v=1796997137"></script>
+</body></html>

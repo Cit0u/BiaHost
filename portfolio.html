@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f1eb">
+  <meta name="description" content="Bianca Beauty — unhas, maquiagem e beleza.">
+  <title>Portfólio | Bianca Beauty</title>
+  <script>
+    (() => {
+      let t; try { t = localStorage.getItem('tema'); } catch {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css?v=1796997137">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✿</span><span>Bianca <i>Alves</i> Beauty<small>NAIL DESIGN STUDIO</small></span></a>
+  <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a class="" href="index.html">Início</a>
+    <a class="" href="servicos.html">Serviços</a>
+    <a class="active" href="portfolio.html">Portfólio</a>
+    <a class="" href="contacto.html">Contacto</a>
+    <a class="nav-cta" href="agendamento.html">Agendar <span>↗</span></a>
+  </nav>
+  <button class="theme-toggle" type="button"></button>
+</header>
+<main>
+<section class="page-hero portfolio-hero"><span class="eyebrow">TRABALHOS &amp; INSPIRAÇÕES</span>
+  <h1>Beleza com<br><em>personalidade.</em></h1>
+  <p>Um pouco dos trabalhos de unhas, maquiagem e noivas realizados pela Bianca Beauty.</p>
+</section>
+<div class="portfolio-tabs"><a href="#unhas">Unhas</a><a href="#maquiagens">Maquiagens</a><a href="#noivas">Noivas</a></div>
+<section id="unhas" class="portfolio-section">
+  <h2>Unhas</h2>
+  <div class="portfolio-grid section-wrap">
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u1.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u2.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u3.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u4.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u5.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u6.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u7.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/u8.webp"
+        alt="Trabalho de unhas Bianca Beauty"></figure>
+  </div>
+</section>
+<section id="maquiagens" class="portfolio-section">
+  <h2>Maquiagens</h2>
+  <div class="portfolio-grid section-wrap">
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m1.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m2.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m3.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m4.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m5.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/m6.webp"
+        alt="Maquiagem e produção Bianca Beauty"></figure>
+  </div>
+</section>
+<section id="noivas" class="portfolio-section">
+  <h2>Noivas</h2>
+  <div class="portfolio-grid section-wrap">
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/n1.webp"
+        alt="Produção para noiva Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/n2.webp"
+        alt="Produção para noiva Bianca Beauty"></figure>
+    <figure class="portfolio-item"><img loading="lazy" decoding="async" src="static/img/n3.webp"
+        alt="Produção para noiva Bianca Beauty"></figure>
+  </div>
+</section>
+<section class="center-cta">
+  <h2>Gostou de algum estilo?</h2><a class="btn btn-primary" href="agendamento.html">Agendar agora ↗</a>
+</section>
+</main>
+<footer class="footer">
+  <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✿</span><span>Bianca <i>Alves</i> Beauty<small>NAIL DESIGN STUDIO</small></span></a><p>Realçando sua beleza em cada detalhe.</p></div>
+  <div class="footer-links"><a href="servicos.html">Serviços</a><a href="portfolio.html">Portfólio</a><a href="agendamento.html">Agendamento</a><a href="contacto.html">Contacto</a></div>
+  <small class="copyright">© 2026 Bianca Beauty · Feito com carinho</small>
+</footer>
+<script src="static/js/main.js?v=1796997137"></script>
+
+</body></html>
