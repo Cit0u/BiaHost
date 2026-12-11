@@ -82,12 +82,13 @@
 
       <div class="time-picker-field full">
         <div class="field-heading">
-          <label>Horário de preferência *</label>
-          <span class="field-hint" id="time-hint">Selecione um horário</span>
+          <label>Qual período você prefere? *</label>
+          <span class="field-hint">O horário exato será combinado pelo WhatsApp</span>
         </div>
-        <input type="hidden" name="time" id="booking-time" required>
-        <div class="time-period"><strong>Manhã · 08:00 às 10:00</strong><div class="time-slots" id="morning-slots"></div></div>
-        <div class="time-period"><strong>Tarde · 14:00 às 18:30</strong><div class="time-slots" id="afternoon-slots"></div></div>
+        <div class="period-options" role="group" aria-label="Período preferencial">
+          <label class="period-option"><input type="radio" name="time" value="Preferencialmente de manhã (entre 08:00 e 10:00)" required><span>Manhã<br><small>Entre 08:00 e 10:00</small></span></label>
+          <label class="period-option"><input type="radio" name="time" value="Preferencialmente à tarde (entre 14:00 e 18:30)" required><span>Tarde<br><small>Entre 14:00 e 18:30</small></span></label>
+        </div>
       </div>
 
       <label class="full">Observação adicional

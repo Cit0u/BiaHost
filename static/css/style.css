@@ -1727,12 +1727,8 @@ img { height: auto; }
 .period-option span { display:flex; align-items:center; justify-content:center; min-height:52px; padding:12px; border:1px solid var(--line); background:#fffdfa; color:var(--ink); font:600 12px var(--sans); transition:background .2s,border-color .2s,color .2s,transform .2s; }
 .period-option input:checked + span { border-color:#bd8fa0; background:#f5e9ed; color:#805b6a; }
 .period-option input:focus-visible + span { outline:2px solid #9d7181; outline-offset:3px; }
-.time-period + .time-period { margin-top:22px; }
-.time-period > strong { display:block; margin-bottom:12px; color:var(--ink); font:600 11px var(--sans); }
-.time-slots { display:flex; flex-wrap:wrap; gap:9px; }
 :root[data-theme="dark"] .period-option span { background:#1d181a; border-color:#483b3f; color:#dfb3c2; }
 :root[data-theme="dark"] .period-option input:checked + span { background:#3a2b31; border-color:#bd8fa0; }
-:root[data-theme="dark"] .time-period > strong { color:#eadde0; }
 
 /* Transição discreta entre páginas, com respeito à preferência de movimento. */
 @view-transition { navigation: auto; }
