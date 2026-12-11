@@ -9,6 +9,7 @@
   const prevButton = document.getElementById('calendar-prev');
   const nextButton = document.getElementById('calendar-next');
   const message = document.getElementById('booking-message');
+
   const whatsapp = 'https://wa.me/5531984980880';
 
   const today = new Date();
@@ -88,14 +89,22 @@
     if (value('name').split(/\s+/).length < 2) return fail('Informe seu nome completo.');
     if (!value('service')) return fail('Selecione o serviço desejado.');
     if (!selectedDate) return fail('Escolha uma data no calendário.');
+<<<<<<< HEAD
     if (!value('time')) return fail('Escolha se prefere atendimento de manhã ou à tarde.');
+=======
+    if (!value('time')) return fail('Escolha o horário de sua preferência.');
+>>>>>>> f59068f (Minor fixed bugs)
 
     const lines = [
       'Olá, Bianca! Gostaria de consultar a disponibilidade para um atendimento.',
       `Nome: ${value('name')}`,
       `Serviço: ${value('service')}`,
       `Data desejada: ${parseKey(selectedDate).toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' })}`,
+<<<<<<< HEAD
       `Período/horário preferencial: ${value('time')}`
+=======
+      `Horário preferencial: ${value('time')}`
+>>>>>>> f59068f (Minor fixed bugs)
     ];
     if (value('notes')) lines.push(`Observação: ${value('notes')}`);
     const url = `${whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`;
