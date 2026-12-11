@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/style.css?v=1796997137">
+  <link rel="stylesheet" href="static/css/style.css?v=20261211b">
 </head>
 <body>
 <header class="site-header">
@@ -46,7 +46,6 @@
 
     <div class="form-grid">
       <label>Nome completo *<input name="name" autocomplete="name" required placeholder="Como podemos chamar você?"></label>
-      <label>Telefone / WhatsApp *<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required minlength="10" maxlength="16" placeholder="(31) 90000-0000"></label>
       <label class="service-picker full">Serviço desejado *
         <select name="service" required>
           <option value="" disabled selected>Selecione um serviço</option>
@@ -71,13 +70,23 @@
 
       <div class="date-picker-field full">
         <div class="field-heading">
-          <label>Quando prefere ser atendida? *</label>
-          <span class="field-hint">O período será confirmado pelo WhatsApp</span>
+          <label>Escolha a data *</label>
+          <span class="field-hint">Todos os dias disponíveis</span>
         </div>
-        <div class="period-options" role="group" aria-label="Período desejado">
-          <label class="period-option"><input type="radio" name="period" value="Essa semana" required><span>Essa semana</span></label>
-          <label class="period-option"><input type="radio" name="period" value="Semana que vem" required><span>Semana que vem</span></label>
+        <input type="hidden" name="date" id="booking-date" required>
+        <div class="calendar" aria-label="Calendário para escolher a data">
+          <div class="calendar-header">
+            <button type="button" class="calendar-nav" id="calendar-prev" aria-label="Mês anterior">‹</button>
+            <strong id="calendar-month" aria-live="polite"></strong>
+            <button type="button" class="calendar-nav" id="calendar-next" aria-label="Próximo mês">›</button>
+          </div>
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+          </div>
+          <div class="calendar-days" id="calendar-days"></div>
+          <div class="calendar-legend"><span><i></i> Disponível</span><span><i></i> Data selecionada</span><span><i></i> Indisponível</span></div>
         </div>
+        <p class="selected-date" id="selected-date" aria-live="polite">Selecione um dia no calendário.</p>
       </div>
 
       <div class="time-picker-field full">
@@ -110,7 +119,7 @@
     <h3>Um tempinho<br><em>para você.</em></h3>
     <p>Os atendimentos são combinados exclusivamente pelo WhatsApp. Os períodos e horários indicados são preferências, sujeitos à confirmação da Bianca.</p>
     <div class="aside-line"></div>
-    <p><strong>Horário de atendimento</strong><br>Manhã: 08:00 — 10:00<br>Tarde: 14:00 — 18:30</p>
+    <p><strong>Horário de atendimento</strong><br>08:00 — 10:00<br>14:00 — 18:30</p>
     <small>Horários sujeitos à disponibilidade.</small>
   </aside>
 </section>
@@ -122,5 +131,5 @@
 </footer>
 <script src="static/js/main.js?v=20261211" defer></script>
 
-<script src="static/js/booking.js?v=20261211" defer></script>
+<script src="static/js/booking.js?v=20261211b" defer></script>
 </body></html>
