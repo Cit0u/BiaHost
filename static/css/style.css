@@ -105,7 +105,7 @@ img {
     padding: 12px 21px;
     background: var(--sand);
     color: white;
-    border-radius: 2px
+    border-radius: 10px
 }
 
 .nav-cta span,
@@ -212,7 +212,8 @@ h3 em {
 
 .btn-primary {
     background: var(--sand);
-    color: white
+    color: white;
+    border-radius: 10px
 }
 
 .btn-primary:hover {
@@ -388,6 +389,7 @@ h2 {
 
 .btn-light {
     background: var(--paper);
+    border-radius:10px;
     color: var(--ink)
 }
 
@@ -1208,7 +1210,8 @@ h3 em {
     background: #f0e2e8;
     color: #8f6c7a;
     font-size: 11px;
-    letter-spacing: 1px
+    letter-spacing: 1px;
+    border-radius: 10px
 }
 
 .portfolio-section>h2 {
@@ -1473,6 +1476,7 @@ img { height: auto; }
 .btn-whats {
     background: #5f8069;
     color: #fff;
+    border-radius: 10px;
 }
 .btn-whats:hover {
     background: #4d6b56;
@@ -1481,6 +1485,7 @@ img { height: auto; }
 .btn-whats-outline {
     background: transparent;
     color: #44624d;
+    border-radius: 10px;
     border: 1px solid #5f8069;
 }
 .btn-whats-outline:hover {
