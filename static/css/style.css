@@ -1730,6 +1730,7 @@ img { height: auto; }
 .period-option { position:relative; cursor:pointer; }
 .period-option input { position:absolute; opacity:0; pointer-events:none; }
 .period-option span { display:flex; align-items:center; justify-content:center; min-height:52px; padding:12px; border:1px solid var(--line); background:#fffdfa; color:var(--ink); font:600 12px var(--sans); transition:background .2s,border-color .2s,color .2s,transform .2s; }
+.time-picker-field .period-option span { flex-direction:column; gap:4px; }
 .period-option input:checked + span { border-color:#bd8fa0; background:#f5e9ed; color:#805b6a; }
 .period-option input:focus-visible + span { outline:2px solid #9d7181; outline-offset:3px; }
 :root[data-theme="dark"] .period-option span { background:#1d181a; border-color:#483b3f; color:#dfb3c2; }
