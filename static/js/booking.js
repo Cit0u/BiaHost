@@ -96,7 +96,7 @@
       `Nome: ${value('name')}`,
       `Serviço: ${value('service')}`,
       `Data desejada: ${parseKey(selectedDate).toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' })}`,
-      `Horário preferencial: ${value('time')}`
+      `Período preferencial: ${value('time')}`
     ];
     if (value('notes')) lines.push(`Observação: ${value('notes')}`);
     const url = `${whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`;
